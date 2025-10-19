@@ -1,0 +1,29 @@
+use master
+
+CREATE DATABASE Control_AutorLibros
+
+use Control_AutorLibros
+
+CREATE TABLE Autor 
+( CodigoAutor char(5),
+PrimerNombre varchar(25),
+PrimerApellido varchar(30),
+FechaNacimiento date,
+Nacionalidad varchar(35))
+
+CREATE TABLE Libro
+( CodigoLibro char(10),
+Titulo varchar(max),
+ISBN varchar(20),
+A�oEdicion char(4),
+CodigoEditorial char(5))
+
+CREATE TABLE Editorial
+( CodigoEditorial char(5),
+Nombre varchar(45),
+Pais varchar(50))
+
+CREATE TABLE Detalle_AutorLibro
+(CodigoAutor char(5),
+CodigoLibro char(10),
+Fecha date)
